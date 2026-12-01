@@ -1,7 +1,8 @@
-### SQL Data Warehouse and Analytics Project
+## SQL Data Warehouse and Analytics Project
+
 Welcome to the Data Warehouse and Analytics project Repository!
 This project demonstrates a comprehensive data warehousing and an analytics solution, from building a data warehouse to generating actionable insights, Designed as a portfolio projects highlights industry best practices in data engineering and analytics.
------------
+---
 ## Project Requirements
 
 ### Building the data warehouse(Data Enginerring)
@@ -14,7 +15,7 @@ This project demonstrates a comprehensive data warehousing and an analytics solu
 --**Integration**: Combine both sources into a single, user-friendly data model designed for analytical queries.
 --**Scope**: Focus on the latest datasets only; historization of data is not required.
 --**Documentation**: Provide clear documentation of the data model to support both business stakeholders and analytics teams.
-----------
+---
 
 ### BI:Analytics & Reporting(Data Analytics)
 
@@ -26,7 +27,7 @@ Develop SQL-based analytics to deliver detailed insights into:
 
 These insights empower stakeholders with key business metrics, enabling startegic decision-making.
 
-----------
+---
 
 ## License
 This Project is licensed under [MIT License].(LICENSE). You are free to use, modify, and share this project with proper attributions.
