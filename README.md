@@ -8,7 +8,7 @@ This project demonstrates a comprehensive data warehousing and an analytics solu
 
 ### Objective
 
-###Specifications
+### Specifications
 -**Data Sources**: Import data from two source systems(ERP and CRM) provided as CSVfiles.
 -**Data Quality**: Cleans and resolve data quality issues prior to analysis.
 --**Integration**: Combine both sources into a single, user-friendly data model designed for analytical queries.
@@ -18,7 +18,7 @@ This project demonstrates a comprehensive data warehousing and an analytics solu
 
 ### BI:Analytics & Reporting(Data Analytics)
 
-###Objectives
+### Objectives
 Develop SQL-based analytics to deliver detailed insights into:
 -**Customer Behavior**
 -**Product Performance**
