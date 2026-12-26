@@ -81,7 +81,7 @@ The data architecture for this project follows Medallion Architecture: Bronze, S
 2. **Silver Layer:** This layer includes data cleansing, standardization, and normalization processes to prepare data for analysis.
 
 3. **Gold Layer:** Houses business-ready data modeled into a star schema required for reporting and analytics.
-<img width="662" height="544" alt="Data Warehouse Project Architecture" src="https://github.com" />
+![logo]()
 ---
 
 ## 📁 Repository Structure
