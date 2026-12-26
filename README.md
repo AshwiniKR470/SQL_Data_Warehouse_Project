@@ -81,7 +81,7 @@ The data architecture for this project follows Medallion Architecture: Bronze, S
 2. **Silver Layer:** This layer includes data cleansing, standardization, and normalization processes to prepare data for analysis.
 
 3. **Gold Layer:** Houses business-ready data modeled into a star schema required for reporting and analytics.
-![logo](https://github.com/AshwiniKR470/SQL_Data_Warehouse_Project/issues/1#issue-7292392244)
+![logo][(https://github.com/AshwiniKR470/SQL_Data_Warehouse_Project/issues/1#issue-7292392244](https://private-user-images.githubusercontent.com/213066728/760002966-a159e9e0-9e57-4be6-8cbf-fea907c35d8e.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTgyOTc3MDksIm5iZiI6MTc5ODI5NzQwOSwicGF0aCI6Ii8yMTMwNjY3MjgvNzYwMDAyOTY2LWExNTllOWUwLTllNTctNGJlNi04Y2JmLWZlYTkwN2MzNWQ4ZS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjI2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIyNlQxNTAzMjlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zNTUxZTU3YWFjYTQ5MTVlNTg0NjQ0ODlhMjI1ZjJiOWEzZTE5N2YzNzM5MzhlYzAwZTllYTFiNGQ1ZTczYTNlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.GQGQGZm7XLRvXyFPgq563Verco06697JsBOb4RLT4eI))
 ---
 
 ## 📁 Repository Structure
